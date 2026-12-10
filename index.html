@@ -1,49 +1,347 @@
-<!DOCTYPE html>
-</header>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Barbearia Imperial: estilo, tradição e excelência em cada corte."
+    />
 
-<main>
-  <section id="inicio"></section>
-    <h2>Estilo de excelência. Tradição em cada corte.</h2>
+    <title>Barbearia Imperial | Estilo e Tradição</title>
 
-  <p>
-    Uma experincia exclusiva de cuidado masculino.
-  </p>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
 
-  <a href="#contato">Agendar horario</a>
-</Section>
-  <article class="servico">
-    <h3>Corte de cabelo</h3>
-    <p>Cortes clássicos e modernos</p>
-    <span>R$ 45,00</span>
-  </article>
+  <body>
+    <!-- CABEÇALHO -->
+    <header class="header">
+      <div class="container header-container">
+        <a href="#inicio" class="logo">
+          IMPERIAL
+          <span>BARBEARIA</span>
+        </a>
 
-  <article class="servico">
-    <h3>Barba</h3>
-    <p>Modelagem e acabamento</p>
-    <span>R$ 30,00</span>
-  </article>
+        <nav aria-label="Menu principal">
+          <a href="#inicio">Início</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#contato">Contato</a>
+          <a href="#agendamento" class="nav-agendar">Agendar</a>
+        </nav>
+      </div>
+    </header>
 
-  <article class="servico">
-    <h3>Combo Imperial</h3>
-    <p>Corte e barba completos</p>
-    <span>R$ 65,00</span>
-  </article>
+    <main>
+      <!-- BANNER PRINCIPAL -->
+      <section id="inicio" class="hero">
+        <div class="container hero-conteudo">
+          <span class="subtitulo"> Estilo • Tradição • Excelência </span>
 
-  <article class="servico">
-    <h3>Sombrancelha</h3>
-    <p>Acabamento preciso e personalizado</p>
-    <span>R$ 15,00</span>
-  </article>
+          <h1>
+            Estilo de excelência.<br />
+            Tradição em cada corte.
+          </h1>
 
-</div>
-</section>
+          <p>Uma experiência exclusiva de cuidado masculino.</p>
 
-</main>
+          <a href="#agendamento" class="btn"> Agendar horário </a>
+        </div>
+      </section>
 
-<footer>
-  <p>&copy; 2026 Barbearia Imperial.</p>
-</footer>
+      <!-- SERVIÇOS -->
+      <section id="servicos" class="secao">
+        <div class="container">
+          <div class="secao-titulo">
+            <span class="subtitulo">Excelência em cada detalhe</span>
+            <h2>Nossos serviços</h2>
+            <p>Encontre o serviço ideal para o seu estilo.</p>
+          </div>
 
-<script src="assets/js/script.js"></script>
+          <!-- SERVIÇOS INDIVIDUAIS -->
+
+          <div class="servicos-container servicos-individuais">
+            <article class="servico">
+              <h3>Corte de cabelo</h3>
+              <p>Cortes clássicos e modernos.</p>
+              <span>R$ 45,00</span>
+            </article>
+
+            <article class="servico">
+              <h3>Barba</h3>
+              <p>Modelagem e acabamento.</p>
+              <span>R$ 30,00</span>
+            </article>
+
+            <article class="servico">
+              <h3>Sobrancelha</h3>
+              <p>Acabamento preciso e personalizado.</p>
+              <span>R$ 15,00</span>
+            </article>
+          </div>
+
+          <!-- COMBOS EXCLUSIVOS -->
+
+          <div class="secao-titulo titulo-combos">
+            <span class="subtitulo">Mais estilo, mais economia</span>
+            <h2>Combos exclusivos</h2>
+          </div>
+
+          <div class="servicos-container">
+            <article class="servico combo">
+              <h3>Combo Imperial</h3>
+              <p>Corte + Barba</p>
+              <small>60 minutos</small>
+              <span>R$ 65,00</span>
+            </article>
+
+            <article class="servico combo">
+              <h3>Combo Estilo</h3>
+              <p>Corte + Sobrancelha</p>
+              <small>60 minutos</small>
+              <span>R$ 55,00</span>
+            </article>
+
+            <article class="servico combo">
+              <h3>Combo Essencial</h3>
+              <p>Barba + Sobrancelha</p>
+              <small>60 minutos</small>
+              <span>R$ 40,00</span>
+            </article>
+
+            <article class="servico combo">
+              <h3>Combo Premium</h3>
+              <p>Corte + Barba + Sobrancelha</p>
+              <small>90 minutos</small>
+              <span>R$ 75,00</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE A BARBEARIA -->
+      <section id="sobre" class="secao sobre">
+        <div class="container sobre-container">
+          <div class="sobre-imagem">
+            <img
+              src="assets/images/cadeiras.webp"
+              alt="Cadeiras de atendimento em uma barbearia"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="sobre-conteudo">
+            <span class="subtitulo">Nossa história</span>
+
+            <h2>Mais que um corte, uma experiência.</h2>
+
+            <p>
+              A Barbearia Imperial nasceu da paixão pela tradição e pelo cuidado
+              masculino, unindo técnicas clássicas e tendências modernas.
+            </p>
+
+            <h3>Nossos diferenciais</h3>
+
+            <ul>
+              <li>Profissionais qualificados</li>
+              <li>Atendimento personalizado</li>
+              <li>Ambiente exclusivo</li>
+              <li>Produtos de alta qualidade</li>
+            </ul>
+
+            <h3>Nossos produtos</h3>
+
+            <ul>
+              <li>Máquina de corte</li>
+              <li>Pomada capilar</li>
+              <li>Kit barba: shampoo + óleo</li>
+            </ul>
+
+            <a href="#galeria" class="btn"> Conheça nosso espaço </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALERIA -->
+      <section id="galeria" class="secao">
+        <div class="container">
+          <div class="secao-titulo">
+            <span class="subtitulo">Experiência Imperial</span>
+            <h2>Conheça nosso espaço</h2>
+          </div>
+
+          <div class="galeria-container">
+            <figure>
+              <img
+                src="assets/images/corte.webp"
+                alt="Barbeiro realizando um corte de cabelo"
+                loading="lazy"
+              />
+              <figcaption>Estilo e personalidade</figcaption>
+            </figure>
+
+            <figure>
+              <img
+                src="assets/images/barba.webp"
+                alt="Serviço de cuidado com a barba"
+                loading="lazy"
+              />
+              <figcaption>Precisão em cada detalhe</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="agendamento" class="secao contato">
+        <div class="container">
+          <span class="subtitulo">Seu próximo estilo começa aqui</span>
+
+          <h2>Reserve seu horário</h2>
+
+          <p>Cuide da sua aparência com quem valoriza cada detalhe.</p>
+
+          <div class="horarios">
+            <h3>Horários de atendimento</h3>
+            <p>Segunda a sexta: 09h às 19h</p>
+            <p>Sábado: 09h às 17h</p>
+            <p>Domingo: Fechado</p>
+          </div>
+
+          <!-- =====================================
+                  SISTEMA DE AGENDAMENTO
+          ====================================== -->
+
+          <form id="form-agendamento" class="agendamento">
+            <!-- Escolha do profissional -->
+            <label for="barbeiro">Escolha seu barbeiro</label>
+
+            <select id="barbeiro" required>
+              <option value="">Selecione um profissional</option>
+              <option value="Ricardo">Ricardo</option>
+              <option value="Andre">André</option>
+              <option value="Lucas">Lucas</option>
+            </select>
+
+            <!-- Escolha do serviço -->
+            <label for="servico">Selecione o serviço</label>
+
+            <select id="servico" required>
+              <option value="">Escolha um serviço</option>
+
+              <!-- SERVIÇOS INDIVIDUAIS -->
+              <optgroup label="Serviços individuais">
+                <option value="Corte de cabelo">Corte - R$ 45,00</option>
+                <option value="Barba">Barba - R$ 30,00</option>
+                <option value="Sobrancelha">Sobrancelha - R$ 15,00</option>
+              </optgroup>
+
+              <!-- COMBOS EXCLUSIVOS -->
+              <optgroup label="Combos exclusivos">
+                <option value="Combo Imperial">Corte + Barba - R$ 65,00</option>
+                <option value="Combo Estilo">
+                  Corte + Sobrancelha - R$ 55,00
+                </option>
+                <option value="Combo Essencial">
+                  Barba + Sobrancelha - R$ 40,00
+                </option>
+                <option value="Combo Premium">
+                  Corte + Barba + Sobrancelha - R$ 75,00
+                </option>
+              </optgroup>
+            </select>
+
+            <!-- Data do atendimento -->
+            <label for="data">Escolha a data</label>
+            <input type="date" id="data" required />
+
+            <!-- Horários disponíveis -->
+            <h3>Horários disponíveis</h3>
+
+            <div
+              id="horarios-disponiveis"
+              class="horarios-grid"
+              role="group"
+              aria-label="Horários disponíveis"
+            >
+              <p>Selecione o profissional, serviço e data.</p>
+            </div>
+
+            <!-- Legenda dos horários -->
+            <div class="legenda-horarios">
+              <span>Disponível</span>
+              <span>Indisponível</span>
+              <span>Selecionado</span>
+            </div>
+
+            <!-- Confirmação -->
+            <button type="submit" id="confirmar" class="btn" disabled>
+              Confirmar simulação
+            </button>
+
+            <p id="resultado-agendamento" role="status"></p>
+          </form>
+
+          <!-- FIM DO SISTEMA DE AGENDAMENTO -->
+
+          <p class="aviso-demo">
+            Demonstração de portfólio. O agendamento real estará disponível na
+            versão de um estabelecimento contratado.
+          </p>
+        </div>
+      </section>
+      <!-- =====================================
+     CONTATO
+====================================== -->
+
+      <section id="contato" class="secao">
+        <div class="container">
+          <div class="secao-titulo">
+            <span class="subtitulo">Fale conosco</span>
+            <h2>Entre em contato</h2>
+            <p>Estamos à disposição para atender você.</p>
+          </div>
+
+          <div class="contato-container">
+            <article class="contato-card">
+              <h3>Localização</h3>
+              <p>São Paulo - SP</p>
+              <p>Endereço demonstrativo</p>
+            </article>
+
+            <article class="contato-card">
+              <h3>Atendimento</h3>
+              <p>Segunda a sexta: 09h às 19h</p>
+              <p>Sábado: 09h às 17h</p>
+              <p>Domingo: Fechado</p>
+            </article>
+
+            <article class="contato-card">
+              <h3>Agendamento online</h3>
+              <p>Escolha seu profissional e serviço.</p>
+              <a href="#agendamento" class="btn"> Agendar horário </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FIM DO CONTATO -->
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+      <div class="container">
+        <h3>Barbearia Imperial</h3>
+
+        <p>Estilo, tradição e excelência.</p>
+
+        <p>&copy; 2026 Barbearia Imperial.</p>
+
+        <small>Projeto demonstrativo de desenvolvimento web.</small>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
   </body>
 </html>
