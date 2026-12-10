@@ -11,6 +11,7 @@
     <title>Barbearia Imperial | Estilo e Tradição</title>
 
     <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/atendimento.css" />
   </head>
 
   <body>
@@ -25,8 +26,7 @@
         <nav aria-label="Menu principal">
           <a href="#inicio">Início</a>
           <a href="#servicos">Serviços</a>
-          <a href="#sobre">Sobre</a>
-          <a href="#galeria">Galeria</a>
+          <a href="#sobre">O espaço</a>
           <a href="#contato">Contato</a>
           <a href="#agendamento" class="nav-agendar">Agendar</a>
         </nav>
@@ -37,16 +37,26 @@
       <!-- BANNER PRINCIPAL -->
       <section id="inicio" class="hero">
         <div class="container hero-conteudo">
-          <span class="subtitulo"> Estilo • Tradição • Excelência </span>
+          <span class="subtitulo" data-hero-animacao>Barbearia Imperial</span>
 
-          <h1>
-            Estilo de excelência.<br />
-            Tradição em cada corte.
-          </h1>
+          <h1 data-hero-animacao>Seu corte, do jeito que você pediu.</h1>
 
-          <p>Uma experiência exclusiva de cuidado masculino.</p>
+          <p data-hero-animacao>
+            Do corte na tesoura ao degradê na máquina. Escolha seu serviço ou
+            combine corte e barba no mesmo horário.
+          </p>
 
-          <a href="#agendamento" class="btn"> Agendar horário </a>
+          <div class="hero-acoes" data-hero-animacao>
+            <a href="#agendamento" class="btn">Agendar horário</a>
+            <a href="#servicos" class="btn hero-btn-secundario">
+              Ver serviços e preços
+            </a>
+          </div>
+
+          <a href="#combo-imperial" class="hero-destaque" data-hero-animacao>
+            <span>Combo Imperial</span>
+            <strong>Corte + barba por R$ 65</strong>
+          </a>
         </div>
       </section>
 
@@ -82,247 +92,282 @@
           </div>
 
           <!-- COMBOS EXCLUSIVOS -->
+          <section class="menu-combos" aria-labelledby="titulo-combos">
+            <h2 id="titulo-combos">Escolha seu combo</h2>
 
-          <div class="secao-titulo titulo-combos">
-            <span class="subtitulo">Mais estilo, mais economia</span>
-            <h2>Combos exclusivos</h2>
-          </div>
+            <div class="menu-combos-grade">
+              <a
+                id="combo-imperial"
+                class="combo-foto"
+                href="#barbeiro"
+                data-combo="Combo Imperial"
+              >
+                <img
+                  src="assets/images/corte.webp"
+                  alt=""
+                  width="1536"
+                  height="1024"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="combo-foto-legenda">
+                  <h3>Combo Imperial</h3>
+                  <p>Corte + barba · 60&nbsp;min</p>
+                  <div class="combo-foto-acao">
+                    <strong>R$ 65</strong>
+                    <span
+                      >Escolher horário <span aria-hidden="true">→</span></span
+                    >
+                  </div>
+                </div>
+              </a>
 
-          <div class="servicos-container">
-            <article class="servico combo">
-              <h3>Combo Imperial</h3>
-              <p>Corte + Barba</p>
-              <small>60 minutos</small>
-              <span>R$ 65,00</span>
-            </article>
-
-            <article class="servico combo">
-              <h3>Combo Estilo</h3>
-              <p>Corte + Sobrancelha</p>
-              <small>60 minutos</small>
-              <span>R$ 55,00</span>
-            </article>
-
-            <article class="servico combo">
-              <h3>Combo Essencial</h3>
-              <p>Barba + Sobrancelha</p>
-              <small>60 minutos</small>
-              <span>R$ 40,00</span>
-            </article>
-
-            <article class="servico combo">
-              <h3>Combo Premium</h3>
-              <p>Corte + Barba + Sobrancelha</p>
-              <small>90 minutos</small>
-              <span>R$ 75,00</span>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- SOBRE A BARBEARIA -->
-      <section id="sobre" class="secao sobre">
-        <div class="container sobre-container">
-          <div class="sobre-imagem">
-            <img
-              src="assets/images/cadeiras.webp"
-              alt="Cadeiras de atendimento em uma barbearia"
-              loading="lazy"
-            />
-          </div>
-
-          <div class="sobre-conteudo">
-            <span class="subtitulo">Nossa história</span>
-
-            <h2>Mais que um corte, uma experiência.</h2>
-
-            <p>
-              A Barbearia Imperial nasceu da paixão pela tradição e pelo cuidado
-              masculino, unindo técnicas clássicas e tendências modernas.
-            </p>
-
-            <h3>Nossos diferenciais</h3>
-
-            <ul>
-              <li>Profissionais qualificados</li>
-              <li>Atendimento personalizado</li>
-              <li>Ambiente exclusivo</li>
-              <li>Produtos de alta qualidade</li>
-            </ul>
-
-            <h3>Nossos produtos</h3>
-
-            <ul>
-              <li>Máquina de corte</li>
-              <li>Pomada capilar</li>
-              <li>Kit barba: shampoo + óleo</li>
-            </ul>
-
-            <a href="#galeria" class="btn"> Conheça nosso espaço </a>
-          </div>
+              <div class="combo-opcoes">
+                <a href="#barbeiro" data-combo="Combo Estilo">
+                  <div>
+                    <h3>Combo Estilo</h3>
+                    <p>Corte + sobrancelha · 60&nbsp;min</p>
+                  </div>
+                  <strong>R$ 55</strong>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a href="#barbeiro" data-combo="Combo Essencial">
+                  <div>
+                    <h3>Combo Essencial</h3>
+                    <p>Barba + sobrancelha · 60&nbsp;min</p>
+                  </div>
+                  <strong>R$ 40</strong>
+                  <span aria-hidden="true">→</span>node
+                  "C:\Users\Gabriel\Downloads\Imperial-Atualizacao\aplicar-imperial-v2.cjs"
+                  .
+                </a>
+                <a href="#barbeiro" data-combo="Combo Premium">
+                  <div>
+                    <h3>Combo Premium</h3>
+                    <p>Corte + barba + sobrancelha · 90&nbsp;min</p>
+                  </div>
+                  <strong>R$ 75</strong>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </section>
         </div>
       </section>
 
       <!-- GALERIA -->
-      <section id="galeria" class="secao">
+      <section id="sobre" class="espaco-loja" aria-labelledby="titulo-espaco">
         <div class="container">
-          <div class="secao-titulo">
-            <span class="subtitulo">Experiência Imperial</span>
-            <h2>Conheça nosso espaço</h2>
+          <div class="espaco-abertura">
+            <h2 id="titulo-espaco">Por dentro da Imperial</h2>
+            <p>Da cadeira ao acabamento da barba.</p>
           </div>
-
-          <div class="galeria-container">
+          <div id="galeria" class="espaco-galeria">
             <figure>
               <img
-                src="assets/images/corte.webp"
-                alt="Barbeiro realizando um corte de cabelo"
+                src="assets/images/salao-1440.webp"
+                width="1440"
+                height="960"
+                alt="Fileira de cadeiras de couro caramelo diante dos espelhos do salão"
                 loading="lazy"
+                decoding="async"
               />
-              <figcaption>Estilo e personalidade</figcaption>
+              <figcaption>O salão</figcaption>
             </figure>
-
             <figure>
               <img
-                src="assets/images/barba.webp"
-                alt="Serviço de cuidado com a barba"
+                src="assets/images/barba-960.webp"
+                width="960"
+                height="640"
+                alt="Barbeiro aparando a barba de um cliente reclinado na cadeira"
                 loading="lazy"
+                decoding="async"
               />
-              <figcaption>Precisão em cada detalhe</figcaption>
+              <figcaption>O acabamento</figcaption>
             </figure>
           </div>
         </div>
       </section>
 
       <!-- CONTATO -->
-      <section id="agendamento" class="secao contato">
+      <section
+        id="agendamento"
+        class="agenda-loja"
+        aria-labelledby="titulo-agenda"
+      >
         <div class="container">
-          <span class="subtitulo">Seu próximo estilo começa aqui</span>
-
-          <h2>Reserve seu horário</h2>
-
-          <p>Cuide da sua aparência com quem valoriza cada detalhe.</p>
-
-          <div class="horarios">
-            <h3>Horários de atendimento</h3>
-            <p>Segunda a sexta: 09h às 19h</p>
-            <p>Sábado: 09h às 17h</p>
-            <p>Domingo: Fechado</p>
+          <div class="agenda-topo">
+            <h2 id="titulo-agenda">Reserve seu horário</h2>
+            <div class="expediente" id="expediente">
+              <button
+                id="expediente-botao"
+                class="expediente-botao"
+                type="button"
+                aria-expanded="false"
+                aria-controls="expediente-painel"
+              >
+                <span class="expediente-ponto" aria-hidden="true"></span>
+                <span id="situacao-loja">Ver horários</span>
+                <span class="expediente-seta" aria-hidden="true"></span>
+              </button>
+              <div
+                id="expediente-painel"
+                class="expediente-painel"
+                role="region"
+                aria-labelledby="titulo-expediente"
+                hidden
+              >
+                <h3 id="titulo-expediente">Funcionamento</h3>
+                <dl id="expediente-lista"></dl>
+                <small>Horário de São Paulo</small>
+              </div>
+            </div>
           </div>
 
-          <!-- =====================================
-                  SISTEMA DE AGENDAMENTO
-          ====================================== -->
-
-          <form id="form-agendamento" class="agendamento">
-            <!-- Escolha do profissional -->
-            <label for="barbeiro">Escolha seu barbeiro</label>
-
-            <select id="barbeiro" required>
-              <option value="">Selecione um profissional</option>
-              <option value="Ricardo">Ricardo</option>
-              <option value="Andre">André</option>
-              <option value="Lucas">Lucas</option>
-            </select>
-
-            <!-- Escolha do serviço -->
-            <label for="servico">Selecione o serviço</label>
-
-            <select id="servico" required>
-              <option value="">Escolha um serviço</option>
-
-              <!-- SERVIÇOS INDIVIDUAIS -->
-              <optgroup label="Serviços individuais">
-                <option value="Corte de cabelo">Corte - R$ 45,00</option>
-                <option value="Barba">Barba - R$ 30,00</option>
-                <option value="Sobrancelha">Sobrancelha - R$ 15,00</option>
-              </optgroup>
-
-              <!-- COMBOS EXCLUSIVOS -->
-              <optgroup label="Combos exclusivos">
-                <option value="Combo Imperial">Corte + Barba - R$ 65,00</option>
-                <option value="Combo Estilo">
-                  Corte + Sobrancelha - R$ 55,00
-                </option>
-                <option value="Combo Essencial">
-                  Barba + Sobrancelha - R$ 40,00
-                </option>
-                <option value="Combo Premium">
-                  Corte + Barba + Sobrancelha - R$ 75,00
-                </option>
-              </optgroup>
-            </select>
-
-            <!-- Data do atendimento -->
-            <label for="data">Escolha a data</label>
-            <input type="date" id="data" required />
-
-            <!-- Horários disponíveis -->
-            <h3>Horários disponíveis</h3>
-
-            <div
-              id="horarios-disponiveis"
-              class="horarios-grid"
-              role="group"
-              aria-label="Horários disponíveis"
-            >
-              <p>Selecione o profissional, serviço e data.</p>
+          <form id="form-agendamento" class="agenda-painel">
+            <div class="agenda-escolhas">
+              <div class="agenda-campos">
+                <div class="agenda-campo">
+                  <label for="barbeiro">Profissional</label>
+                  <select id="barbeiro" required>
+                    <option value="">Escolha o barbeiro</option>
+                    <option value="Ricardo">Ricardo</option>
+                    <option value="Andre">André</option>
+                    <option value="Lucas">Lucas</option>
+                  </select>
+                </div>
+                <div class="agenda-campo">
+                  <label for="servico">Serviço</label>
+                  <select id="servico" required>
+                    <option value="">Escolha o serviço</option>
+                    <optgroup label="Serviços individuais">
+                      <option
+                        value="Corte de cabelo"
+                        data-minutos="30"
+                        data-preco="45"
+                      >
+                        Corte de cabelo · R$ 45
+                      </option>
+                      <option value="Barba" data-minutos="30" data-preco="30">
+                        Barba · R$ 30
+                      </option>
+                      <option
+                        value="Sobrancelha"
+                        data-minutos="30"
+                        data-preco="15"
+                      >
+                        Sobrancelha · R$ 15
+                      </option>
+                    </optgroup>
+                    <optgroup label="Combos">
+                      <option
+                        value="Combo Imperial"
+                        data-minutos="60"
+                        data-preco="65"
+                      >
+                        Combo Imperial · R$ 65
+                      </option>
+                      <option
+                        value="Combo Estilo"
+                        data-minutos="60"
+                        data-preco="55"
+                      >
+                        Combo Estilo · R$ 55
+                      </option>
+                      <option
+                        value="Combo Essencial"
+                        data-minutos="60"
+                        data-preco="40"
+                      >
+                        Combo Essencial · R$ 40
+                      </option>
+                      <option
+                        value="Combo Premium"
+                        data-minutos="90"
+                        data-preco="75"
+                      >
+                        Combo Premium · R$ 75
+                      </option>
+                    </optgroup>
+                  </select>
+                </div>
+                <div class="agenda-campo campo-data">
+                  <label for="data">Dia da visita</label>
+                  <input type="date" id="data" required />
+                </div>
+              </div>
+              <h3 class="agenda-rotulo" id="titulo-horarios">
+                Horários disponíveis
+              </h3>
+              <div
+                id="horarios-disponiveis"
+                class="agenda-horas"
+                role="group"
+                aria-labelledby="titulo-horarios"
+              >
+                <p>Escolha o profissional e o serviço para ver os horários.</p>
+              </div>
             </div>
 
-            <!-- Legenda dos horários -->
-            <div class="legenda-horarios">
-              <span>Disponível</span>
-              <span>Indisponível</span>
-              <span>Selecionado</span>
+            <div class="agenda-resumo">
+              <h3>Sua escolha</h3>
+              <p class="resumo-servico" id="resumo-servico">
+                Escolha um serviço
+              </p>
+              <dl class="resumo-detalhes">
+                <div>
+                  <dt>Profissional</dt>
+                  <dd id="resumo-profissional">A escolher</dd>
+                </div>
+                <div>
+                  <dt>Data</dt>
+                  <dd id="resumo-data">A escolher</dd>
+                </div>
+                <div>
+                  <dt>Horário</dt>
+                  <dd id="resumo-hora">A escolher</dd>
+                </div>
+                <div>
+                  <dt>Duração</dt>
+                  <dd id="resumo-duracao">—</dd>
+                </div>
+              </dl>
+              <div class="resumo-total">
+                <span>Total</span><strong id="resumo-preco">—</strong>
+              </div>
+              <button type="submit" id="confirmar" disabled>
+                Confirmar simulação
+              </button>
+              <p class="agenda-nota">
+                Demonstração salva apenas neste navegador.
+              </p>
+              <p
+                id="resultado-agendamento"
+                role="status"
+                aria-live="polite"
+              ></p>
             </div>
-
-            <!-- Confirmação -->
-            <button type="submit" id="confirmar" class="btn" disabled>
-              Confirmar simulação
-            </button>
-
-            <p id="resultado-agendamento" role="status"></p>
           </form>
-
-          <!-- FIM DO SISTEMA DE AGENDAMENTO -->
-
-          <p class="aviso-demo">
-            Demonstração de portfólio. O agendamento real estará disponível na
-            versão de um estabelecimento contratado.
-          </p>
         </div>
       </section>
       <!-- =====================================
      CONTATO
 ====================================== -->
 
-      <section id="contato" class="secao">
-        <div class="container">
-          <div class="secao-titulo">
-            <span class="subtitulo">Fale conosco</span>
-            <h2>Entre em contato</h2>
-            <p>Estamos à disposição para atender você.</p>
-          </div>
-
-          <div class="contato-container">
-            <article class="contato-card">
-              <h3>Localização</h3>
-              <p>São Paulo - SP</p>
-              <p>Endereço demonstrativo</p>
-            </article>
-
-            <article class="contato-card">
-              <h3>Atendimento</h3>
-              <p>Segunda a sexta: 09h às 19h</p>
-              <p>Sábado: 09h às 17h</p>
-              <p>Domingo: Fechado</p>
-            </article>
-
-            <article class="contato-card">
-              <h3>Agendamento online</h3>
-              <p>Escolha seu profissional e serviço.</p>
-              <a href="#agendamento" class="btn"> Agendar horário </a>
-            </article>
-          </div>
+      <section
+        id="contato"
+        class="contato-faixa"
+        aria-labelledby="titulo-contato"
+      >
+        <div class="container contato-linha">
+          <h2 id="titulo-contato">Contato</h2>
+          <p>São Paulo, SP</p>
+          <a href="#expediente-botao" id="contato-funcionamento"
+            >Ver funcionamento</a
+          >
+          <a href="#agendamento"
+            >Agendar horário <span aria-hidden="true">↗</span></a
+          >
         </div>
       </section>
 

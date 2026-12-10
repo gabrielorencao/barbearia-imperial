@@ -193,13 +193,15 @@ a:focus-visible {
   border-radius: 8px;
   padding: 30px 25px;
   transition:
-    border-color 0.3s,
-    transform 0.3s;
+    border-color 180ms ease,
+    box-shadow 180ms ease;
 }
 
-.servico:hover {
-  border-color: var(--dourado);
-  transform: translateY(-5px);
+@media (hover: hover) and (pointer: fine) {
+  .servico:hover {
+    border-color: var(--dourado);
+    box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.18);
+  }
 }
 
 .servico h3 {
@@ -659,5 +661,299 @@ nav .nav-agendar:hover {
 @media (max-width: 768px) {
   .contato-container {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Banner da Barbearia Imperial */
+
+.hero {
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.86), rgba(0, 0, 0, 0.22)),
+    url("../images/banner.webp");
+}
+
+.hero h1 {
+  max-width: 12ch;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.05;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  max-width: 44ch;
+  margin-bottom: 24px;
+}
+
+.hero-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-acoes .btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-acoes .hero-btn-secundario {
+  background-color: transparent;
+  border: 1px solid var(--dourado);
+  color: var(--dourado);
+}
+
+.hero-acoes .hero-btn-secundario:hover,
+.hero-acoes .hero-btn-secundario:focus-visible {
+  background-color: var(--dourado);
+  color: var(--preto);
+}
+
+.hero-destaque {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 28px;
+  padding: 8px 14px;
+  border-left: 2px solid var(--dourado);
+}
+
+.hero-destaque span {
+  color: var(--dourado);
+  font-size: 0.85rem;
+}
+
+#combo-imperial {
+  scroll-margin-top: 100px;
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    gap: 10px;
+    padding: 12px 0;
+  }
+
+  .header-container nav {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }
+
+  .header-container nav a {
+    font-size: 0.8rem;
+  }
+
+  .hero {
+    min-height: 460px;
+    padding: 48px 0;
+    text-align: left;
+    background-image:
+      linear-gradient(90deg, rgba(0, 0, 0, 0.86), rgba(0, 0, 0, 0.42)),
+      url("../images/banner.webp");
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 9vw, 52px);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-acoes .btn {
+    width: 100%;
+  }
+}
+
+/* Entrada dos elementos do banner */
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero.hero-animada [data-hero-animacao] {
+    animation: entrada-banner 480ms ease-out backwards;
+    animation-delay: var(--atraso-entrada, 0ms);
+  }
+}
+
+@keyframes entrada-banner {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Destaque dos serviços individuais e leitura do botão principal */
+
+.servicos-individuais .servico {
+  background-image: linear-gradient(
+    145deg,
+    rgba(212, 175, 55, 0.07),
+    transparent 65%
+  );
+}
+
+.servicos-individuais .servico p {
+  line-height: 1.55;
+}
+
+.hero-acoes .btn:not(.hero-btn-secundario) {
+  color: var(--preto);
+}
+
+/* Carta de combos da Imperial */
+.menu-combos {
+  margin-top: clamp(3rem, 7vw, 5.5rem);
+}
+
+.menu-combos h2,
+.menu-combos h3 {
+  font-family: Georgia, serif;
+  line-height: 1.12;
+}
+
+.menu-combos h2 {
+  margin-bottom: 1.25rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.menu-combos-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.combo-foto {
+  position: relative;
+  display: flex;
+  align-items: end;
+  min-height: clamp(20rem, 34vw, 26rem);
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 8px;
+  background: #211d17;
+  color: var(--branco);
+}
+
+.combo-foto img,
+.combo-foto::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.combo-foto img {
+  z-index: -2;
+  object-fit: cover;
+  object-position: 55% 35%;
+}
+
+.combo-foto::before {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(
+    0deg,
+    #13100e 0%,
+    rgba(19, 16, 14, 0.84) 22%,
+    transparent 74%
+  );
+}
+
+.combo-foto-legenda {
+  width: 100%;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.combo-foto h3 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.combo-foto p {
+  margin: 0.35rem 0 1rem;
+  color: #f3e8d7;
+}
+
+.combo-foto-acao {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  border-top: 1px solid #846f53;
+  padding-top: 0.75rem;
+}
+
+.combo-foto-acao strong {
+  font-size: 1.5rem;
+}
+
+.combo-foto-acao > span {
+  color: var(--dourado-claro);
+  font-weight: bold;
+}
+
+.combo-opcoes {
+  display: grid;
+  background: #f2eadd;
+  color: #292219;
+  border-radius: 8px;
+  padding: 0 clamp(1rem, 2.5vw, 2rem);
+}
+
+.combo-opcoes a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1.25rem 0;
+}
+
+.combo-opcoes a + a {
+  border-top: 1px solid #c9bda9;
+}
+
+.combo-opcoes h3 {
+  font-size: clamp(1.25rem, 2.2vw, 1.8rem);
+}
+
+.combo-opcoes p {
+  margin-top: 0.25rem;
+  color: #564c40;
+  font-size: 0.9rem;
+}
+
+.combo-opcoes strong {
+  white-space: nowrap;
+}
+
+.combo-opcoes a > span {
+  color: #75551e;
+}
+
+.menu-combos a:hover h3,
+.menu-combos a:focus-visible h3 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.combo-opcoes a:focus-visible {
+  outline: 2px solid #72561e;
+  outline-offset: 2px;
+}
+
+#barbeiro {
+  scroll-margin-top: 5rem;
+}
+
+@media (max-width: 760px) {
+  .menu-combos-grade {
+    grid-template-columns: 1fr;
+  }
+
+  .combo-foto {
+    min-height: 19rem;
   }
 }

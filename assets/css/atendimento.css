@@ -1,0 +1,428 @@
+/* Espaço, agenda e contato da Imperial */
+.espaco-loja,
+.agenda-loja {
+  padding-block: clamp(3rem, 6vw, 5.75rem);
+}
+
+.espaco-abertura,
+.agenda-topo {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  align-items: baseline;
+  margin-bottom: clamp(1.2rem, 3vw, 2rem);
+}
+
+.espaco-abertura h2,
+.agenda-topo h2,
+.contato-faixa h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  line-height: 1.05;
+}
+
+.espaco-abertura h2,
+.agenda-topo h2 {
+  font-size: clamp(2.05rem, 4.2vw, 3.6rem);
+  letter-spacing: -0.035em;
+}
+
+.espaco-abertura p {
+  font-size: 0.94rem;
+}
+
+.espaco-galeria {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: clamp(0.75rem, 1.6vw, 1.25rem);
+}
+
+.espaco-galeria figure {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.espaco-galeria img {
+  width: 100%;
+  height: clamp(15rem, 28vw, 24rem);
+  object-fit: cover;
+}
+
+.espaco-galeria figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 2.25rem 1.25rem 0.9rem;
+  text-align: left;
+  color: #fff8eb;
+  background: linear-gradient(transparent, rgba(15, 13, 12, 0.82));
+  font:
+    600 1.1rem/1.3 Georgia,
+    serif;
+}
+
+.agenda-loja {
+  background: #171715;
+  border-block: 1px solid #35342f;
+}
+
+.agenda-topo {
+  align-items: center;
+}
+
+.expediente {
+  position: relative;
+  flex: none;
+  z-index: 2;
+}
+
+.expediente-botao {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.85rem;
+  background: #252520;
+  color: #f4edde;
+  border: 1px solid #565347;
+  border-radius: 2rem;
+  font:
+    600 0.86rem/1.2 Arial,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.expediente-ponto {
+  width: 0.57rem;
+  height: 0.57rem;
+  background: #dfb669;
+  border-radius: 50%;
+}
+
+.expediente-botao[data-aberto="true"] .expediente-ponto {
+  background: #a6c391;
+}
+.expediente-seta {
+  width: 0.4rem;
+  height: 0.4rem;
+  margin-left: 0.15rem;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-1px) rotate(45deg);
+}
+.expediente-botao[aria-expanded="true"] .expediente-seta {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.expediente-painel {
+  position: absolute;
+  inset: 100% 0 auto auto;
+  width: min(17rem, 88vw);
+  padding: 1.1rem;
+  border: 1px solid #67604f;
+  border-radius: 9px;
+  background: #26241f;
+  color: #f4edde;
+  box-shadow: 0 1rem 2.2rem #0006;
+}
+
+.expediente-painel[hidden] {
+  display: none;
+}
+.expediente-painel h3 {
+  font:
+    bold 1.18rem/1.2 Georgia,
+    serif;
+}
+.expediente-painel dl {
+  margin: 0.7rem 0 0.4rem;
+}
+.expediente-painel dl > div,
+.resumo-detalhes > div,
+.resumo-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.expediente-painel dl > div {
+  padding: 0.2rem 0;
+  font-size: 0.88rem;
+}
+.expediente-painel dd {
+  white-space: nowrap;
+}
+.expediente-painel small {
+  color: #c4bba8;
+}
+
+.agenda-painel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(17.5rem, 1fr);
+  align-items: stretch;
+  border: 1px solid #444036;
+  border-radius: 12px;
+  background: #1e1e1b;
+}
+
+.agenda-escolhas,
+.agenda-resumo {
+  min-width: 0;
+  padding: clamp(1.2rem, 3.3vw, 2.75rem);
+}
+
+.agenda-campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem 1rem;
+}
+.campo-data {
+  grid-column: 1 / -1;
+}
+.agenda-campo {
+  display: grid;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.agenda-campo label,
+.agenda-rotulo {
+  font:
+    600 0.95rem/1.4 Arial,
+    sans-serif;
+  color: #f2e9d9;
+}
+.agenda-campo select,
+.agenda-campo input {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding-inline: 0.7rem;
+  color-scheme: dark;
+  background: #171715;
+  color: #faf6ee;
+  border: 1px solid #625b4e;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 1rem;
+}
+.agenda-campo select {
+  cursor: pointer;
+}
+.agenda-rotulo {
+  margin: 1.55rem 0 0.65rem;
+}
+.agenda-horas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(4.35rem, 1fr));
+  gap: 0.45rem;
+}
+
+.agenda-horas p {
+  grid-column: 1 / -1;
+  padding: 0.65rem 0.85rem;
+  border-left: 2px solid #a78953;
+  background: #25251f;
+  color: #d5ccbc;
+  font-size: 0.93rem;
+}
+.agenda-horas .horario {
+  min-height: 44px;
+  border: 1px solid #60594c;
+  border-radius: 5px;
+  background: #191916;
+  color: #f4efe5;
+  font:
+    600 0.94rem/1 Arial,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.agenda-horas .horario:hover:enabled {
+  border-color: #e4c47f;
+  color: #fbe1a6;
+}
+.agenda-horas .horario[aria-pressed="true"] {
+  border-color: #e8cb86;
+  background: #e8cb86;
+  color: #211d16;
+}
+.agenda-horas .horario[aria-pressed="true"]:hover {
+  color: #211d16;
+}
+.agenda-horas .horario:disabled {
+  color: #a8a197;
+  border-color: #444139;
+  background: #22221e;
+  text-decoration: line-through;
+  cursor: default;
+}
+
+.agenda-resumo {
+  display: flex;
+  flex-direction: column;
+  border-radius: 0 11px 11px 0;
+  background: #f2eadd;
+  color: #2b241b;
+}
+.agenda-resumo h3 {
+  font:
+    bold clamp(1.65rem, 2.5vw, 2.15rem)/1.1 Georgia,
+    serif;
+}
+.agenda-resumo .resumo-servico {
+  margin: 0.55rem 0 1.15rem;
+  color: #624c33;
+  font-weight: bold;
+}
+.resumo-detalhes {
+  margin-bottom: 1.15rem;
+  font-size: 0.9rem;
+}
+.resumo-detalhes > div {
+  padding-block: 0.23rem;
+}
+.resumo-detalhes dt {
+  color: #615647;
+}
+.resumo-detalhes dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 600;
+}
+.resumo-total {
+  margin-top: auto;
+  padding: 0.8rem 0;
+  border-top: 1px solid #bdae96;
+  font-weight: 600;
+}
+.resumo-total strong {
+  font:
+    bold 1.7rem/1.25 Georgia,
+    serif;
+}
+.agenda-resumo #confirmar {
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid #28241f;
+  border-radius: 5px;
+  background: #28241f;
+  color: #fff7e6;
+  font:
+    600 0.95rem/1.3 Arial,
+    sans-serif;
+  cursor: pointer;
+}
+.agenda-resumo #confirmar:disabled {
+  opacity: 1;
+  background: #d9cfbe;
+  color: #51483d;
+  border-color: #c2b6a1;
+  cursor: default;
+}
+.agenda-resumo .agenda-nota {
+  margin: 0.6rem 0 0;
+  font-size: 0.79rem;
+  color: #60574c;
+}
+.agenda-resumo #resultado-agendamento {
+  margin-top: 0.65rem;
+  color: #285332;
+  text-align: left;
+  font:
+    600 0.88rem/1.5 Arial,
+    sans-serif;
+}
+.agenda-resumo #resultado-agendamento[data-erro] {
+  color: #8a2c20;
+}
+.agenda-loja :is(button, select, input):focus-visible {
+  outline: 3px solid #eac77e;
+  outline-offset: 3px;
+}
+.agenda-resumo #confirmar:focus-visible {
+  outline-color: #755626;
+}
+.agenda-loja #barbeiro,
+#expediente-botao {
+  scroll-margin-top: 5rem;
+}
+
+.contato-faixa {
+  padding-block: clamp(1.15rem, 3vw, 2.2rem);
+}
+.contato-linha {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.6rem;
+}
+.contato-faixa h2 {
+  font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+  margin-right: auto;
+}
+.contato-faixa p,
+.contato-faixa a {
+  font-size: 0.9rem;
+}
+.contato-faixa a {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  min-height: 44px;
+  color: #e4d6bb;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+@media (max-width: 800px) {
+  .agenda-painel {
+    grid-template-columns: 1fr;
+  }
+  .agenda-resumo {
+    border-radius: 0 0 11px 11px;
+  }
+  .espaco-abertura {
+    align-items: start;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+}
+@media (max-width: 600px) {
+  .espaco-galeria {
+    grid-template-columns: 1fr;
+  }
+  .espaco-galeria img {
+    height: auto;
+    aspect-ratio: 1.95;
+  }
+  .agenda-topo {
+    position: relative;
+    align-items: start;
+    gap: 0.65rem;
+  }
+  .expediente {
+    position: static;
+  }
+  .agenda-topo h2 {
+    max-width: 9ch;
+  }
+  .expediente-botao {
+    font-size: 0.8rem;
+    padding-inline: 0.68rem;
+  }
+  .contato-faixa h2 {
+    flex-basis: 100%;
+  }
+  .contato-linha {
+    gap: 0.05rem 1.1rem;
+  }
+}
+@media (max-width: 450px) {
+  .agenda-campos {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+}
